@@ -1,0 +1,11 @@
+RAPPORT HSE - HSE Système
+========================
+Incidents totaux : 1
+Incidents ouverts : 1
+Incidents critiques : 0
+Risques identifiés : 1
+Risques élevés (>=6) : 1
+Actions en cours : 1
+Actions terminées : 0
+Inspections non conformes : 0
+Formations actives : 1
